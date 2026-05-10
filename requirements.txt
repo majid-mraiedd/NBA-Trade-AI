@@ -1,0 +1,7 @@
+ortools
+pandas
+numpy
+matplotlib
+seaborn
+nba_api
+requests

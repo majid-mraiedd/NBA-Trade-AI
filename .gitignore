@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Distribution / Data
+.project
+.pydevproject
+.settings/
+
+# Graphics/Output
+championship_blueprint.png
+roster_compatibility_visual.png
+roster_compatibility_heatmap.png
+
+# IDEs
+.vscode/
+.idea/
